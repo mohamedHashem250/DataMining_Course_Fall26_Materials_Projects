@@ -143,5 +143,3 @@ Training and validation curves, reconstruction error distributions, latent-space
 - Matplotlib
 - Seaborn
 - Jupyter Notebook
-
-All neural network architectures are implemented using PyTorch, with reusable components and straightforward training and evaluation procedures.
